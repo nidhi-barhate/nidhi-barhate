@@ -1,9 +1,8 @@
-# ════════════════════════════════════════════
+# ═══════════════════════════════
 # 👋 NIDHI BARHATE
 
 ### Software Engineer • Building Intelligent Systems
-# ════════════════════════════════════════════
-
+# ═══════════════════════════════
 > *"Every repository teaches one concept. Every project solves one real problem."*
 
 ---
