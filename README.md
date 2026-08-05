@@ -30,8 +30,8 @@ Current Repository
 
 # ⭐ FEATURED REPOSITORIES
 
-| Repository                                                                                       | Topic                                |
-| ------------------------------------------------------------------------------------------------ | ------------------------------------ |
+| Repository                                                                                     | Topic                                |
+| ---------------------------------------------------------------------------------------------- | ------------------------------------ |
 | 🔗 **[01-llm-playground](https://github.com/nidhi-barhate/01-llm-playground)**                 | LLM Fundamentals                     |
 | 🔗 **[02-prompt-engineering-lab](https://github.com/nidhi-barhate/02-prompt-engineering-lab)** | Prompt Engineering                   |
 | 🔗 **[03-function-calling-lab](https://github.com/nidhi-barhate/03-function-calling-lab)**     | Function Calling                     |
@@ -39,7 +39,7 @@ Current Repository
 | 🔗 **[05-rag-foundation](https://github.com/nidhi-barhate/05-rag-foundation)**                 | Retrieval-Augmented Generation (RAG) |
 | 🔗 **[06-advanced-rag](https://github.com/nidhi-barhate/06-advanced-rag)**                     | Hybrid Search & Advanced Retrieval   |
 | 🔗 **[07-multi-agent-system](https://github.com/nidhi-barhate/07-multi-agent-system)**         | Multi-Agent Systems                  |
-| 🔗 **[08-ai-code-reviewer](https://github.com/nidhi-barhate/08-ai-code-reviewer)**             | AI Code Review                       |
+| 🔗 **[08-ai-workflow-automation](https://github.com/nidhi-barhate/08-ai-workflow-automation)** | AI Workflow Automation               |
 | 🔗 **[09-enterprise-rag](https://github.com/nidhi-barhate/09-enterprise-rag)**                 | Enterprise RAG                       |
 | 🔗 **[10-ai-assistant-platform](https://github.com/nidhi-barhate/10-ai-assistant-platform)**   | AI Assistant Platform                |
 ---
