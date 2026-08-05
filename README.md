@@ -78,16 +78,8 @@ Current Repository
 
 ---
 
-# 📊 GITHUB ACTIVITY
+<!-- # 📊 GITHUB ACTIVITY-->
 
-<!-- GitHub Stats Card -->
-
-<!-- Top Languages Card -->
-
-### 🐍 Contribution Graph
-
-<!-- Replace this with your generated snake SVG -->
-```
 
 ---
 
