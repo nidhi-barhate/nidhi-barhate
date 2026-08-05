@@ -1,8 +1,8 @@
-# ═══════════════════════════════
+
 # 👋 NIDHI BARHATE
 
 ### Software Engineer • Building Intelligent Systems
-# ═══════════════════════════════
+
 > *"Every repository teaches one concept. Every project solves one real problem."*
 
 ---
@@ -20,10 +20,10 @@ I believe the best way to learn is by building. Every repository in this profile
 ```text
 AI Engineering Journey
 
-██████░░░░  6 / 10 Repositories
+█████████░░░  7 / 10 Repositories
 
 Current Repository
-→ Advanced RAG
+→ Multi-Agent Systems
 ```
 
 ---
