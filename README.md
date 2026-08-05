@@ -9,7 +9,7 @@
 
 # 🎯 MISSION
 
-Building production-grade AI systems through hands-on engineering.
+Building production grade AI systems through hands-on engineering.
 
 I believe the best way to learn is by building. Every repository in this profile represents a real engineering problem solved through clean architecture, practical implementation, and continuous learning.
 
@@ -87,9 +87,6 @@ Current Repository
 ### 🐍 Contribution Graph
 
 <!-- Replace this with your generated snake SVG -->
-
-```markdown
-![Snake animation](https://github.com/nidhi-barhate/blob/output/github-contribution-grid-snake.svg)
 ```
 
 ---
