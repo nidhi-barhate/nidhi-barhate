@@ -20,10 +20,10 @@ I believe the best way to learn is by building. Every repository in this profile
 ```text
 AI Engineering Journey
 
-█████████░░░  7 / 10 Repositories
+██████████░░  9 / 10 Repositories
 
 Current Repository
-→ Multi-Agent Systems
+→ Enterprise RAG
 ```
 
 ---
