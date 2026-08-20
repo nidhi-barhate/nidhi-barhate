@@ -2,6 +2,7 @@
 # 👋 NIDHI BARHATE
 
 ### Software Engineer • Building Intelligent Systems
+🔗 **[View Profile](https://nidhi-barhate.github.io/aboutme-v2/)**  
 
 > *"Every repository teaches one concept. Every project solves one real problem."*
 
