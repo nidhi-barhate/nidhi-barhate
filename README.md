@@ -87,7 +87,7 @@ Current Repository
 ## 🤝 CONNECT
 
 * 💼 LinkedIn: **http://linkedin.com/in/nidhi-barhate**
-* 📧 Email: **nidhi.b.workspace@gmail.com**
+* 📧 Email: **nidhi.b.mywork@gmail.com**
 
 ---
 
